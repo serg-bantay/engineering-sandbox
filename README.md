@@ -1,2 +1,2 @@
 # engineering-sandbox
-this is where I post my personal engineering / analytics projects
+this is where I share some of my personal engineering / analytics projects
